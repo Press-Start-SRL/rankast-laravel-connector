@@ -1,0 +1,5 @@
+/vendor/
+/.phpunit.cache/
+/workbench/
+composer.lock
+.phpunit.result.cache
